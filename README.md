@@ -1,4 +1,5 @@
-# IG Shadow
+# IG Shadow 
+![Status](https://img.shields.io/badge/Status-Outdated-red)
 
 A terminal tool that asks Instagram to hide the follower and following lists on your account.
 
